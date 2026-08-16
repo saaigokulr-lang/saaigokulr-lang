@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FFF&height=220&section=header&text=SAAI%20GOKUL%20R&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Engineer&descAlignY=55&descSize=20)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=220&section=header&text=SAAI%20GOKUL%20R&fontSize=55&fontColor=ffffff&fontAlignY=35)
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Engineer;LLM+Application+Developer;RAG+%26+Knowledge+Graph+Builder;Turning+Data+Into+Decisions" alt="Typing SVG" />
@@ -182,6 +182,6 @@ Open to collaborating on:
 
 ![Profile Views](https://komarev.com/ghpvc/?username=saaigokulr-lang&color=00F7FF&style=flat-square)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7B2FFF,100:00F7FF&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=120&section=footer)
 
 </div>
