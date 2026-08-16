@@ -164,7 +164,7 @@ Open to collaborating on:
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Email-saaigokulr%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saaigokulr@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LinkedIn](https://www.linkedin.com/in/r-saai-gokul-972b58295/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saaigokulr-lang)
 
 📍 Chennai, India &nbsp;|&nbsp; 📞 +91 7708904177
