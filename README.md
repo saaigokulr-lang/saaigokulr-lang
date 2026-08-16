@@ -1,4 +1,3 @@
-## Hi there 👋
 <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FFF&height=220&section=header&text=SAAI%20GOKUL%20R&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Engineer&descAlignY=55&descSize=20)
@@ -164,7 +163,7 @@ Open to collaborating on:
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Email-saaigokulr%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saaigokulr@gmail.com)
-[![LinkedIn](https://www.linkedin.com/in/r-saai-gokul-972b58295/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/r-saai-gokul-972b58295/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saaigokulr-lang)
 
 📍 Chennai, India &nbsp;|&nbsp; 📞 +91 7708904177
@@ -186,18 +185,3 @@ Open to collaborating on:
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7B2FFF,100:00F7FF&height=120&section=footer)
 
 </div>
-
-<!--
-**saaigokulr-lang/saaigokulr-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
